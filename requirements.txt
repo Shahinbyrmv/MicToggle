@@ -1,0 +1,20 @@
+# Tüm sürümler SABİT: normal Windows PC'de ve UTM (ARM) Windows'ta birebir aynı paketler kurulur.
+# Hepsinin Windows x64 + Python 3.12 için hazır (derleme gerektirmeyen) paketi doğrulandı.
+
+# Çalışma zamanı
+comtypes==1.5.0
+pycaw==20260927
+psutil==7.2.2
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.1
+PyQt6-sip==13.13.1
+
+# Derleme zamanı (ikon üretimi + paketleme)
+Pillow==13.0.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+altgraph==0.17.5
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
+packaging==26.4
+setuptools==84.2.1

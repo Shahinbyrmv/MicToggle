@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller çıktıları (exe GitHub Releases'e yüklenir, depoya değil)
+build/
+dist/
+*.spec
+MicToggle.exe
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
